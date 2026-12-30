@@ -1,34 +1,58 @@
 import PageLayout from "@/components/PageLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Users, Map, FileText, Smartphone, Bot, Building2, Heart } from "lucide-react";
+import { Users, Map, FileText, Smartphone, Bot, Building2, Heart, QrCode, Brain } from "lucide-react";
 
 const projects = [
   {
-    title: "Compassionate Data Donation Prototype (MindShare)",
+    title: "My Health Summary: SMART on FHIR Web App",
+    meta: "HL7 International, Break the Code • Dec 2026",
     bulletPoints: [
-      "Co-designed and prototyped \u201cMindShare\u201d in Figma, a digital well-being app that provides personalized habit insights and coping tools, allowing users to securely donate anonymized social media data for health research",
-      "Conducted a mixed-method user needs assessment (n=15) using semi-structured interviews and clinical scales (BSMAS, GAD-7, PHQ-8), analyzed via PSPP (Pearson correlations, t-tests) and NVivo (thematic coding) to develop targeted user personas",
-      "Ensured strict REB ethical compliance by stripping personally identifiable information and formally handing over the anonymized dataset to the research lead at CAMH for future academic dissemination"
+      "Built a mobile-first SMART on FHIR web app (fhirclient.js, PKCE) letting walk-in patients pull clinical records and share an encrypted International Patient Summary (IPS) via a SMART Health Link QR pass",
+      "Added item-level consent controls, active/historical record grouping, and clinical safety logic distinguishing missing data from patient-withheld records to prevent clinician misinterpretation"
+    ],
+    icon: QrCode,
+    color: "bg-secondary",
+    iconColor: "text-secondary-foreground"
+  },
+  {
+    title: "CanadaCares.AI: AI Stroke Triage Prototype",
+    meta: "HSIL Hackathon, Harvard University • Apr 2026",
+    bulletPoints: [
+      "Co-developed an AI-driven stroke triage prototype with a cross-functional team to synthesize fragmented EMR data into a structured one-page clinical summary readable in under 15 seconds",
+      "Consulted with UHN and Toronto Western Hospital clinicians to validate a PHIPA-compliant triage workflow aimed at reducing stroke Door-to-Needle times by ~12 minutes"
+    ],
+    icon: Brain,
+    color: "bg-primary-light",
+    iconColor: "text-primary"
+  },
+  {
+    title: "MindShare: Compassionate Data Donation Prototype",
+    meta: "University of Toronto (in collaboration with CAMH Research Lead) • Mar 2026",
+    bulletPoints: [
+      "Co-designed and prototyped a digital well-being app in Figma enabling users to access personalized habit insights and securely donate de-identified social media data for mental health research under REB-compliant privacy standards",
+      "Conducted a mixed-methods user needs assessment (n=15) using interviews and validated clinical scales (BSMAS, GAD-7, PHQ-8), analyzing findings in PSPP and NVivo to build user personas and deliver an anonymized research dataset"
     ],
     icon: Heart,
     color: "bg-accent",
     iconColor: "text-accent-foreground"
   },
   {
-    title: "Health System Transformation – AI Scribe Implementation",
+    title: "Orthopedic Clinic AI Scribe: Workflow Transformation",
+    meta: "University of Toronto • Dec 2025",
     bulletPoints: [
-      "Analyzed orthopedic clinic workflows to identify documentation bottlenecks contributing to after-hours charting and clinician fatigue",
-      "Designed an AI scribe–enabled future-state workflow with governance and evaluation plans, projecting reduced documentation backlog and improved same-day chart completion"
+      "Analyzed current-state orthopedic clinic workflows to pinpoint documentation bottlenecks driving after-hours charting and clinician burnout",
+      "Designed an AI scribe-enabled future-state workflow, governance framework, and evaluation plan to reduce charting backlogs and improve same-day documentation completion"
     ],
     icon: Bot,
     color: "bg-secondary",
     iconColor: "text-secondary-foreground"
   },
   {
-    title: "AI Policy Framework for Provincial Diabetes Prevention",
+    title: "Provincial Diabetes Prevention: AI Policy Framework",
+    meta: "University of Toronto • Nov 2025",
     bulletPoints: [
-      "Developed a macro-level policy framework for an EMR-integrated AI diabetes risk prediction system, addressing data fragmentation, inconsistent monitoring, and system-level inequities",
-      "Defined stakeholder roles, governance structures, funding mechanisms, interoperability requirements, and digital tools needed for province-wide AI-enabled prevention"
+      "Developed a macro-level policy framework for deploying an EMR-embedded AI diabetes risk prediction system, addressing data fragmentation, inconsistent monitoring, and system-level inequities",
+      "Defined stakeholder roles, governance structures, funding mechanisms, interoperability requirements, and digital tools needed for province-wide adoption of AI-enabled prevention"
     ],
     icon: Building2,
     color: "bg-primary-light",
@@ -46,11 +70,11 @@ const projects = [
     iconColor: "text-accent-foreground"
   },
   {
-    title: "Geospatial Analysis of Hypertension Inequities",
+    title: "Toronto Hypertension Inequities: Geospatial GIS Analysis",
+    meta: "University of Waterloo • Nov 2024",
     bulletPoints: [
-      "Conducted a geospatial analysis using ArcGIS Pro and GeoDa to map hypertension prevalence by age and sex in Toronto",
-      "Integrated socioeconomic and environmental indicators to identify clusters of inequity",
-      "Produced insights to inform targeted public health planning and equitable resource allocation"
+      "Applied Geographic Information Systems (GIS) and statistical modeling tools, ArcGIS Pro and GeoDa, to analyze spatial patterns of hypertension across Toronto's neighbourhoods, integrating socioeconomic and environmental datasets",
+      "Built geospatial clustering and regression models revealing relationships between high blood pressure, walkability, tree density, and material deprivation"
     ],
     icon: Map,
     color: "bg-secondary",
@@ -68,11 +92,11 @@ const projects = [
     iconColor: "text-primary"
   },
   {
-    title: "Maternal mHealth App Proposal",
+    title: "Maternal Air Quality Intervention: Mobile Health Solution",
+    meta: "University of Waterloo • Apr 2024",
     bulletPoints: [
-      "Proposed a mobile health app delivering real-time air-quality alerts and health recommendations for pregnant individuals",
-      "Based on case study research and collaboration with public health agencies",
-      "Demonstrated how digital health tools empower vulnerable populations to take preventive actions against environmental risks"
+      "Developed a mobile health policy intervention to deliver real-time air quality alerts and personalized health guidance for pregnant women",
+      "Analyzed case studies and user engagement evidence to design an accessible, secure digital solution supported by local public health partners"
     ],
     icon: Smartphone,
     color: "bg-accent-warm",
@@ -110,6 +134,9 @@ const Projects = () => {
                       <Icon className={`h-7 w-7 ${project.iconColor}`} />
                     </div>
                     <CardTitle className="text-2xl font-serif">{project.title}</CardTitle>
+                    {project.meta && (
+                      <p className="text-sm text-muted-foreground">{project.meta}</p>
+                    )}
                   </CardHeader>
                   <CardContent>
                     <ul className="space-y-2 text-muted-foreground">

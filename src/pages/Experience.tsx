@@ -3,24 +3,31 @@ import { Briefcase } from "lucide-react";
 
 const experiences = [
   {
-    title: "Medical Office Assistant",
-    organization: "Whole Health Medical Center",
-    period: "Sep 2025 – Present",
+    title: "Clinical Informatics Support",
+    organization: "EHN Canada",
+    period: "May 2026 – Present",
     bulletPoints: [
-      "Manage patient intake, scheduling, billing, and documentation using Accuro EMR, while handling phone, email, and in-person communication professionally",
-      "Support physicians by taking patient vital signs, assisting with routine point-of-care testing, and preparing exam rooms",
-      "Coordinate referrals, process faxes and medical forms, and maintain supplies to ensure efficient clinical workflow"
+      "Administer enterprise clinical systems (Kipu EMR and Clinical Notes AI scribe) across 14 national sites, managing role-based access control (RBAC), custom clinical form builds, system configuration, and operational transitions for new site launches and external facility handovers",
+      "Engineer workflow automations using Power Automate, Office Scripts, and Jotform to streamline operational reporting, synchronize user licenses with Microsoft Entra ID (Azure AD), and automate staff training deployment",
+      "Partner with national operations to reduce clinical variability across sites by retiring legacy forms and deploying standardized templates, while restructuring the internal knowledge base to support AI-assisted ticket resolution"
+    ]
+  },
+  {
+    title: "Medical Office Assistant",
+    organization: "Whole Health Medical Centre",
+    period: "Sep 2025 – Apr 2026",
+    bulletPoints: [
+      "Assisted a 3-physician family and walk-in clinic (65+ patients/day), managing patient intake, scheduling, OHIP billing, referral coordination, and electronic fax/form processing in Accuro EMR to maintain accurate clinical records and clinic throughput",
+      "Supported physicians in frontline clinical workflows by recording patient vital signs, assisting with routine point-of-care testing, and preparing exam rooms"
     ]
   },
   {
     title: "Volunteer Coordinator Assistant",
     organization: "Shepherd Village",
-    period: "June – Aug 2025",
+    period: "Jun – Aug 2025",
     bulletPoints: [
-      "Supported volunteer recruitment, training, and scheduling using Vome volunteer management software and Excel",
-      "Coordinated various events and monthly information sessions to enhance engagement",
-      "Managed volunteer communications and evaluations, contributing to improved program outcomes",
-      "Performed administrative tasks such as data entry, reporting, and survey analysis to streamline operations"
+      "Coordinated volunteer recruitment, training, and scheduling for 100+ volunteers using Vome management software and Excel, while facilitating monthly information sessions to drive engagement",
+      "Analyzed volunteer survey and evaluation data to generate operational reports, informing onboarding updates, retention planning, and scheduling improvements"
     ]
   },
   {
@@ -28,9 +35,8 @@ const experiences = [
     organization: "University of Waterloo",
     period: "Feb – Dec 2024",
     bulletPoints: [
-      "Supporting a PhD thesis aimed at analyzing the impact of nutritional policies on sugar levels in beverages across various countries",
-      "Employing web scraping and data aggregation techniques to collect extensive nutritional information from global brand and manufacturer websites, enabling comprehensive analysis of health policies and trends in sugar consumption",
-      "Advancing global health insights by assisting in research that assesses the effectiveness of public health interventions on reducing sugar intake, aimed at guiding future policies to improve nutritional standards"
+      "Collected and aggregated beverage nutritional data from global brand and manufacturer websites using web scraping techniques for a School of Public Health Sciences PhD study",
+      "Compiled and organized multi-country datasets to support cross-national analysis of nutrition policies and sugar consumption trends"
     ]
   },
   {
@@ -47,9 +53,8 @@ const experiences = [
     organization: "Bayshore Specialty Rx",
     period: "May – Aug 2022",
     bulletPoints: [
-      "Coordinated operations between Specialties and DEX departments to ensure timely and accurate delivery of medications, supporting patient care across diverse communities",
-      "Verified the accuracy of 300+ medications daily, maintaining strict quality control standards and reinforcing medication safety practices",
-      "Streamlined logistics through efficient label production and shipping management, improving workflow reliability and healthcare accessibility"
+      "Verified the accuracy of 200+ specialty medications daily under strict quality control standards, reinforcing medication safety and error prevention",
+      "Coordinated cross-departmental fulfillment between Specialties and DEX teams, managing label production and shipping workflows to ensure timely patient deliveries"
     ]
   },
   {
@@ -67,9 +72,10 @@ const experiences = [
     organization: "Sienna Senior Living",
     period: "Nov 2019 – Mar 2020",
     bulletPoints: [
-      "Supported the Director of Care in delivering resident care and facility operations",
+      "Supervised by the Director of Care, providing support in various aspects of resident care and facility operations",
       "Demonstrated strong organizational skills through archiving and data entry responsibilities, and ensuring accurate documentation",
-      "Assisted with archiving, documentation, and activity facilitation to promote social and physical wellbeing for residents"
+      "Took a proactive role in enhancing residents' quality of life by leading exercise activities and recreational events, fostering physical well-being and social engagement",
+      "Created an innovative 4-day program focusing on residents' Bill of Rights, combining education with fun activities and socialization, enriching the resident experience"
     ]
   }
 ];

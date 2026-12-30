@@ -11,20 +11,32 @@ const skills = {
         { name: "SAS" },
         { name: "R" },
         { name: "Altair AI Studio (RapidMiner)" },
-        
+        { name: "PSPP" },
+        { name: "NVivo" },
+        { name: "Mixed-Methods Research" }
       ]
     },
     workflowProcess: {
       label: "Workflow & Process Design",
       skills: [
-        { name: "BPMN Notation" }
+        { name: "BPMN Workflow Mapping" }
       ]
     },
     emr: {
       label: "Electronic Health & Medical Records (EHR/EMR)",
       skills: [
         { name: "Accuro EMR" },
-        { name: "Kipu" }
+        { name: "Kipu EMR" },
+        { name: "AI Scribes (Clinical Notes AI)" }
+      ]
+    },
+    interoperabilityAccess: {
+      label: "Interoperability & Access",
+      skills: [
+        { name: "HL7 FHIR" },
+        { name: "SMART on FHIR" },
+        { name: "Role-Based Access Control (RBAC)" },
+        { name: "Microsoft Entra ID (Azure AD)" }
       ]
     },
     gis: {
@@ -43,7 +55,9 @@ const skills = {
         { name: "Slack" },
         { name: "Social Media" },
         { name: "Power Automate" },
-        { name: "Atlassian (Jira & Confluence)" }
+        { name: "Atlassian (Jira & Confluence)" },
+        { name: "Office Scripts" },
+        { name: "Jotform" }
       ]
     },
     webDesign: {
@@ -52,6 +66,13 @@ const skills = {
         { name: "Figma" },
         { name: "Lovable (Vibe Coding)" },
         { name: "Canva" }
+      ]
+    },
+    privacyEthics: {
+      label: "Privacy & Ethics",
+      skills: [
+        { name: "PHIPA" },
+        { name: "REB / TCPS 2 Compliance" }
       ]
     }
   },
@@ -74,8 +95,9 @@ const skills = {
     { name: "Teamwork" },
   ],
   languages: [
-    { name: "English", level: "Fluent" },
+    { name: "English", level: "Native" },
     { name: "Cantonese", level: "Fluent (Spoken)" },
+    { name: "Mandarin", level: "Basic (Spoken)" },
   ]
 };
 
